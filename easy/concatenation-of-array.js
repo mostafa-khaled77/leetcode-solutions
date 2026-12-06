@@ -5,7 +5,6 @@
  * Time     : O(n)
  * Space    : O(n)
  */
-
 var getConcatenation = function (nums) {
   const n = nums.length;
   const ans = new Array(2 * n);
